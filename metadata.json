@@ -1,0 +1,5 @@
+{
+  "name": "spatio_datamanage",
+  "description": "A high-fidelity replica of a spatial big data management platform dashboard featuring a data tree, tabular view, and responsive layout.",
+  "requestFramePermissions": []
+}
